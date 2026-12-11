@@ -1,0 +1,250 @@
+/* Container that anchors the badge to the image (classic loop) */
+.vos-db-wrap {
+	position: relative;
+	display: block;
+}
+
+/* Avoids the gap below inline images, so the ribbon sits flush */
+.vos-db-wrap img {
+	vertical-align: bottom;
+}
+
+/* Single product page: the badge is a direct child of the gallery */
+.woocommerce-product-gallery {
+	position: relative;
+}
+
+/* Block themes: container of the "Product image" block */
+.wc-block-components-product-image {
+	position: relative;
+}
+
+/*
+ * Badge: the outer container is positioned and carries the shadow (drop-shadow is not
+ * clipped by clip-path); the inner shape carries the color, the clip and the text.
+ * Always in the top-left corner.
+ */
+.vos-db-badge {
+	position: absolute;
+	z-index: 20;
+	top: 8px;
+	left: 8px;
+	display: block;
+	color: #fff;
+	font-family: var(--vos-db-font-family, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif);
+	font-size: var(--vos-db-font-size, 14px);
+	font-weight: var(--vos-db-font-weight, 700);
+	font-style: var(--vos-db-font-style, normal);
+	line-height: 1.2;
+	text-align: center;
+	white-space: nowrap;
+	pointer-events: none;
+	filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.vos-db-badge__shape {
+	display: block;
+	box-sizing: border-box;
+	padding: 4px 10px;
+	background: var(--vos-db-color, #d63638);
+}
+
+/* Simple shapes */
+.vos-db-badge--pill .vos-db-badge__shape {
+	border-radius: 999px;
+}
+
+.vos-db-badge--rectangle .vos-db-badge__shape {
+	border-radius: 2px;
+}
+
+.vos-db-badge--circle .vos-db-badge__shape {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 3.6em;
+	height: 3.6em;
+	padding: 0;
+	border-radius: 50%;
+}
+
+/* Wavy star: 12 waves, outline generated as a 120-point polygon */
+.vos-db-badge--starburst .vos-db-badge__shape {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 4em;
+	height: 4em;
+	padding: 0;
+	clip-path: polygon(50.00% 0.00%, 52.58% 0.74%, 54.97% 2.68%, 57.11% 5.14%, 59.08% 7.29%, 61.13% 8.47%, 63.49% 8.47%, 66.28% 7.60%, 69.35% 6.53%, 72.40% 6.05%, 75.00% 6.70%, 76.87% 8.63%, 77.97% 11.51%, 78.58% 14.70%, 79.22% 17.55%, 80.41% 19.59%, 82.45% 20.78%, 85.30% 21.42%, 88.49% 22.03%, 91.37% 23.13%, 93.30% 25.00%, 93.95% 27.60%, 93.47% 30.65%, 92.40% 33.72%, 91.53% 36.51%, 91.53% 38.87%, 92.71% 40.92%, 94.86% 42.89%, 97.32% 45.03%, 99.26% 47.42%, 100.00% 50.00%, 99.26% 52.58%, 97.32% 54.97%, 94.86% 57.11%, 92.71% 59.08%, 91.53% 61.13%, 91.53% 63.49%, 92.40% 66.28%, 93.47% 69.35%, 93.95% 72.40%, 93.30% 75.00%, 91.37% 76.87%, 88.49% 77.97%, 85.30% 78.58%, 82.45% 79.22%, 80.41% 80.41%, 79.22% 82.45%, 78.58% 85.30%, 77.97% 88.49%, 76.87% 91.37%, 75.00% 93.30%, 72.40% 93.95%, 69.35% 93.47%, 66.28% 92.40%, 63.49% 91.53%, 61.13% 91.53%, 59.08% 92.71%, 57.11% 94.86%, 54.97% 97.32%, 52.58% 99.26%, 50.00% 100.00%, 47.42% 99.26%, 45.03% 97.32%, 42.89% 94.86%, 40.92% 92.71%, 38.87% 91.53%, 36.51% 91.53%, 33.72% 92.40%, 30.65% 93.47%, 27.60% 93.95%, 25.00% 93.30%, 23.13% 91.37%, 22.03% 88.49%, 21.42% 85.30%, 20.78% 82.45%, 19.59% 80.41%, 17.55% 79.22%, 14.70% 78.58%, 11.51% 77.97%, 8.63% 76.87%, 6.70% 75.00%, 6.05% 72.40%, 6.53% 69.35%, 7.60% 66.28%, 8.47% 63.49%, 8.47% 61.13%, 7.29% 59.08%, 5.14% 57.11%, 2.68% 54.97%, 0.74% 52.58%, 0.00% 50.00%, 0.74% 47.42%, 2.68% 45.03%, 5.14% 42.89%, 7.29% 40.92%, 8.47% 38.87%, 8.47% 36.51%, 7.60% 33.72%, 6.53% 30.65%, 6.05% 27.60%, 6.70% 25.00%, 8.63% 23.13%, 11.51% 22.03%, 14.70% 21.42%, 17.55% 20.78%, 19.59% 19.59%, 20.78% 17.55%, 21.42% 14.70%, 22.03% 11.51%, 23.13% 8.63%, 25.00% 6.70%, 27.60% 6.05%, 30.65% 6.53%, 33.72% 7.60%, 36.51% 8.47%, 38.87% 8.47%, 40.92% 7.29%, 42.89% 5.14%, 45.03% 2.68%, 47.42% 0.74%);
+}
+
+/* Shapes that hang from the top edge of the image */
+.vos-db-badge--pennant,
+.vos-db-badge--ribbon,
+.vos-db-badge--semicircle {
+	top: 0;
+}
+
+/* Tag with a point at the bottom */
+.vos-db-badge--pennant .vos-db-badge__shape {
+	min-width: 2.8em;
+	padding: 0.45em 0.8em 1.15em;
+	clip-path: polygon(0 0, 100% 0, 100% calc(100% - 0.7em), 50% 100%, 0 calc(100% - 0.7em));
+}
+
+/* Vertical ribbon with a notch */
+.vos-db-badge--ribbon .vos-db-badge__shape {
+	min-width: 2.6em;
+	padding: 0.6em 0.7em 1.8em;
+	clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 0.8em), 0 100%);
+}
+
+/* Semicircle: flat edge on top, curve below */
+.vos-db-badge--semicircle .vos-db-badge__shape {
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+	width: 4.4em;
+	height: 2.2em;
+	padding: 0.3em 0 0;
+	border-radius: 0 0 2.2em 2.2em;
+}
+
+/*
+ * Corner triangle: stuck to the top-left corner, with the text rotated
+ * -45° along the bisector. The text center is 2.3em from the corner
+ * (1.63em in x and y); with a 4.4em side up to "-100%" fits.
+ */
+.vos-db-badge--corner {
+	top: 0;
+	left: 0;
+}
+
+.vos-db-badge--corner .vos-db-badge__shape {
+	position: relative;
+	width: 4.4em;
+	height: 4.4em;
+	padding: 0;
+	clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.vos-db-badge--corner .vos-db-badge__text {
+	position: absolute;
+	top: 1.63em;
+	left: 1.63em;
+	transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Animations (the outer container is animated; the triangle scales from its corner) */
+.vos-db-badge--corner {
+	transform-origin: 0 0;
+}
+
+.vos-db-badge--anim-pulse {
+	animation: vos-db-pulse 1.8s ease-in-out infinite;
+}
+
+.vos-db-badge--anim-shake {
+	animation: vos-db-shake 3s ease-in-out infinite;
+}
+
+/* Shine: sweep of light clipped to the shape's silhouette */
+.vos-db-badge--anim-shine .vos-db-badge__shape {
+	position: relative;
+	overflow: hidden;
+}
+
+.vos-db-badge--anim-shine .vos-db-badge__shape::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 50%;
+	height: 100%;
+	background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+	transform: translateX(-150%) skewX(-20deg);
+	animation: vos-db-shine 2.8s ease-in-out infinite;
+	pointer-events: none;
+}
+
+@keyframes vos-db-pulse {
+	0%,
+	100% {
+		transform: scale(1);
+	}
+	50% {
+		transform: scale(1.1);
+	}
+}
+
+@keyframes vos-db-shake {
+	0%,
+	30%,
+	100% {
+		transform: rotate(0);
+	}
+	6% {
+		transform: rotate(-4deg);
+	}
+	12% {
+		transform: rotate(4deg);
+	}
+	18% {
+		transform: rotate(-3deg);
+	}
+	24% {
+		transform: rotate(3deg);
+	}
+}
+
+@keyframes vos-db-shine {
+	0% {
+		transform: translateX(-150%) skewX(-20deg);
+	}
+	60%,
+	100% {
+		transform: translateX(350%) skewX(-20deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vos-db-badge,
+	.vos-db-badge__shape::after {
+		animation: none !important;
+	}
+}
+
+/*
+ * Temporary ribbon: full-width strip stuck to the bottom edge of the image.
+ * Uses the global typography; the background and text colors come from each campaign.
+ */
+.vos-db-ribbon {
+	position: absolute;
+	z-index: 19;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	box-sizing: border-box;
+	padding: 0.45em 0.75em;
+	overflow: hidden;
+	background: var(--vos-db-ribbon-bg, #d63638);
+	color: var(--vos-db-ribbon-fg, #fff);
+	font-family: var(--vos-db-font-family, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif);
+	font-size: var(--vos-db-font-size, 14px);
+	font-weight: var(--vos-db-font-weight, 700);
+	font-style: var(--vos-db-font-style, normal);
+	line-height: 1.2;
+	text-align: center;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	pointer-events: none;
+}
+
+/* Fallback: hides the native "Sale!" badge (classic and blocks) */
+.woocommerce span.onsale,
+.wc-block-components-product-sale-badge,
+.wp-block-woocommerce-product-sale-badge,
+.wc-block-grid__product-onsale {
+	display: none !important;
+}

@@ -1,0 +1,254 @@
+.vos-db-shapes {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin: 12px 0 20px;
+}
+
+.vos-db-shape-option {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	min-width: 120px;
+	padding: 16px 20px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+	cursor: pointer;
+}
+
+.vos-db-shape-option:has(input:checked) {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.vos-db-shape-preview {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 64px;
+}
+
+/* In the preview the badge is not positioned over an image */
+.vos-db-shape-preview .vos-db-badge {
+	position: static;
+}
+
+/* Color range table */
+.vos-db-ranges {
+	max-width: 640px;
+}
+
+.vos-db-ranges td {
+	vertical-align: middle;
+}
+
+.vos-db-ranges .vos-db-badge {
+	position: static;
+}
+
+/* Color rules by category */
+.vos-db-rules {
+	max-width: 560px;
+	margin: 8px 0;
+}
+
+.vos-db-rule {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0 0 6px;
+	padding: 8px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.vos-db-rule-handle {
+	color: #787c82;
+	cursor: move;
+}
+
+.vos-db-rule-order {
+	min-width: 28px;
+	font-weight: 600;
+}
+
+.vos-db-rule-name {
+	flex: 1;
+}
+
+.vos-db-rule-remove {
+	color: #b32d2e;
+}
+
+.vos-db-rule-placeholder {
+	height: 44px;
+	margin: 0 0 6px;
+	border: 1px dashed #2271b1;
+	border-radius: 4px;
+	background: #f0f6fc;
+}
+
+/* Layout with live preview */
+.vos-db-layout {
+	display: flex;
+	align-items: flex-start;
+	gap: 32px;
+}
+
+.vos-db-main {
+	flex: 1;
+	min-width: 0;
+}
+
+.vos-db-live {
+	position: sticky;
+	top: 48px;
+	flex: 0 0 290px;
+	box-sizing: border-box;
+	padding: 16px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.vos-db-live h2 {
+	margin-top: 0;
+}
+
+.vos-db-live-stage {
+	display: flex;
+	justify-content: center;
+	margin-bottom: 12px;
+}
+
+/* Sample image the badge is anchored to (uses .vos-db-wrap from badge.css) */
+.vos-db-live-image {
+	width: 240px;
+	height: 240px;
+	border-radius: 4px;
+	background: linear-gradient(135deg, #e9ebee, #cdd1d6);
+}
+
+.vos-db-live-image::after {
+	content: attr(data-label);
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #8c8f94;
+	font-size: 13px;
+}
+
+@media (max-width: 1100px) {
+	.vos-db-layout {
+		flex-direction: column;
+	}
+
+	.vos-db-live {
+		position: static;
+		flex: none;
+		order: -1;
+		width: 100%;
+	}
+}
+
+/* Ribbon campaigns */
+.vos-db-campaign-preview {
+	display: flex;
+	justify-content: center;
+	margin: 12px 0 20px;
+}
+
+.vos-db-campaign-field {
+	margin: 0 0 18px;
+}
+
+.vos-db-campaign-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+}
+
+.vos-db-campaign-warning {
+	padding: 8px 12px;
+	border-left: 4px solid #d63638;
+	background: #fcf0f1;
+}
+
+/* Statistics */
+.vos-db-stats .vos-db-periods {
+	margin: 12px 0 16px;
+}
+
+.vos-db-stats h2 {
+	margin-top: 28px;
+}
+
+.vos-db-stats-table {
+	max-width: 900px;
+}
+
+.vos-db-stats-table th.num,
+.vos-db-stats-table td.num {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.vos-db-stats-table tr.vos-db-low td {
+	color: #646970;
+}
+
+.vos-db-swatch {
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+	margin-right: 8px;
+	border: 1px solid rgba(0, 0, 0, 0.2);
+	border-radius: 3px;
+	vertical-align: -2px;
+}
+
+.vos-db-rate {
+	display: inline-block;
+	min-width: 56px;
+	font-weight: 600;
+}
+
+.vos-db-bar {
+	display: inline-block;
+	width: 90px;
+	height: 8px;
+	margin-left: 8px;
+	border-radius: 4px;
+	background: #e0e0e0;
+	vertical-align: middle;
+}
+
+.vos-db-bar > span {
+	display: block;
+	height: 100%;
+	border-radius: 4px;
+	background: #2271b1;
+}
+
+.vos-db-note {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 1px 7px;
+	border-radius: 9px;
+	font-size: 11px;
+}
+
+.vos-db-note-low {
+	background: #f0f0f1;
+	color: #646970;
+}
+
+.vos-db-note-best {
+	background: #d7f0dd;
+	color: #1a6e30;
+}

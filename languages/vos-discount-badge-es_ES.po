@@ -1,0 +1,655 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: VOS Discount Badge 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-15 00:00+0000\n"
+"PO-Revision-Date: 2026-11-15 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: vos-discount-badge\n"
+
+#: vos-discount-badge.php:71
+msgid "VOS Discount Badge requires WooCommerce to be active."
+msgstr "VOS Discount Badge requiere que WooCommerce esté activo."
+
+#: includes/class-campaigns.php:72 includes/class-campaigns.php:74
+#: includes/class-campaigns.php:75
+msgid "Temporary ribbons"
+msgstr "Cintas temporales"
+
+#: includes/class-campaigns.php:73
+msgid "Ribbon campaign"
+msgstr "Campaña de cinta"
+
+#: includes/class-campaigns.php:76
+msgid "Add campaign"
+msgstr "Añadir campaña"
+
+#: includes/class-campaigns.php:77
+msgid "Add ribbon campaign"
+msgstr "Añadir campaña de cinta"
+
+#: includes/class-campaigns.php:78
+msgid "Edit ribbon campaign"
+msgstr "Editar campaña de cinta"
+
+#: includes/class-campaigns.php:79
+msgid "New campaign"
+msgstr "Nueva campaña"
+
+#: includes/class-campaigns.php:80
+msgid "View campaign"
+msgstr "Ver campaña"
+
+#: includes/class-campaigns.php:81
+msgid "Search campaigns"
+msgstr "Buscar campañas"
+
+#: includes/class-campaigns.php:82
+msgid "No campaigns found."
+msgstr "No se han encontrado campañas."
+
+#: includes/class-campaigns.php:83
+msgid "No campaigns found in the Trash."
+msgstr "No se han encontrado campañas en la papelera."
+
+#: includes/class-campaigns.php:84
+msgid "View campaigns"
+msgstr "Ver campañas"
+
+#: includes/class-campaigns.php:85
+msgid "Filter campaigns list"
+msgstr "Filtrar lista de campañas"
+
+#: includes/class-campaigns.php:86
+msgid "Campaigns list navigation"
+msgstr "Navegación de la lista de campañas"
+
+#: includes/class-campaigns.php:87
+msgid "Campaigns list"
+msgstr "Lista de campañas"
+
+#: includes/class-campaigns.php:88
+msgid "Campaign published."
+msgstr "Campaña publicada."
+
+#: includes/class-campaigns.php:89
+msgid "Campaign published privately."
+msgstr "Campaña publicada de forma privada."
+
+#: includes/class-campaigns.php:90
+msgid "Campaign reverted to draft."
+msgstr "Campaña devuelta a borrador."
+
+#: includes/class-campaigns.php:91
+msgid "Campaign scheduled."
+msgstr "Campaña programada."
+
+#: includes/class-campaigns.php:92
+msgid "Campaign updated."
+msgstr "Campaña actualizada."
+
+#: includes/class-campaigns.php:124
+msgid "Internal campaign name"
+msgstr "Nombre interno de la campaña"
+
+#: includes/class-campaigns.php:323
+msgid "Draft"
+msgstr "Borrador"
+
+#: includes/class-campaigns.php:324
+msgid "Incomplete"
+msgstr "Incompleta"
+
+#: includes/class-campaigns.php:325
+msgid "Scheduled"
+msgstr "Programada"
+
+#: includes/class-campaigns.php:326
+msgid "Active"
+msgstr "Activa"
+
+#: includes/class-campaigns.php:327
+msgid "Ended"
+msgstr "Finalizada"
+
+#: includes/class-campaigns.php:359 includes/class-campaigns.php:382
+msgid "Ribbon text"
+msgstr "Texto de la cinta"
+
+#: includes/class-campaigns.php:368
+msgid "Temporary ribbon"
+msgstr "Cinta temporal"
+
+#: includes/class-campaigns.php:379
+msgid ""
+"The ribbon appears in the shop, archives, shortcodes and product blocks, but"
+" not on the single product page."
+msgstr ""
+"La cinta se muestra en la tienda, archivos, shortcodes y bloques de "
+"productos, pero no en la página individual del producto."
+
+#: includes/class-campaigns.php:385 includes/class-settings.php:798
+msgid "Product image"
+msgstr "Imagen del producto"
+
+#. translators: %d: maximum number of characters.
+#: includes/class-campaigns.php:398
+#, php-format
+msgid "Maximum %d characters."
+msgstr "Máximo %d caracteres."
+
+#: includes/class-campaigns.php:404
+msgid "Background color"
+msgstr "Color de fondo"
+
+#: includes/class-campaigns.php:406
+msgid "Text color"
+msgstr "Color del texto"
+
+#: includes/class-campaigns.php:413
+msgid "Start"
+msgstr "Inicio"
+
+#: includes/class-campaigns.php:415
+msgid "End"
+msgstr "Fin"
+
+#. translators: %s: site time zone, e.g. America/Santiago.
+#: includes/class-campaigns.php:423
+#, php-format
+msgid ""
+"Times use the site time zone (%s). Text, start, end and at least one "
+"product, category or tag are required; outside the period the ribbon is not "
+"shown."
+msgstr ""
+"La hora usa la zona horaria del sitio (%s). Texto, inicio, fin y al menos un"
+" producto, categoría o etiqueta son obligatorios; fuera del periodo la cinta"
+" no se muestra."
+
+#: includes/class-campaigns.php:430
+msgid ""
+"The end date must be after the start date. Until it is, the campaign will "
+"not be shown."
+msgstr ""
+"La fecha de fin debe ser posterior a la de inicio. Mientras no lo sea, la "
+"campaña no se mostrará."
+
+#: includes/class-campaigns.php:436
+msgid "Products"
+msgstr "Productos"
+
+#: includes/class-campaigns.php:440
+msgid "Search products by name or SKU…"
+msgstr "Buscar productos por nombre o SKU…"
+
+#: includes/class-campaigns.php:455
+msgid "Categories (optional)"
+msgstr "Categorías (opcional)"
+
+#: includes/class-campaigns.php:455
+msgid "Choose categories…"
+msgstr "Elegir categorías…"
+
+#: includes/class-campaigns.php:455
+msgid "Includes the subcategories of the chosen categories."
+msgstr "Incluye las subcategorías de las categorías elegidas."
+
+#: includes/class-campaigns.php:456
+msgid "Tags (optional)"
+msgstr "Etiquetas (opcional)"
+
+#: includes/class-campaigns.php:456
+msgid "Choose tags…"
+msgstr "Elegir etiquetas…"
+
+#: includes/class-campaigns.php:461
+msgid "Priority"
+msgstr "Prioridad"
+
+#: includes/class-campaigns.php:463
+msgid ""
+"If a product is in several active campaigns at once, the one with the lowest"
+" number is used."
+msgstr ""
+"Si un producto está en varias campañas activas a la vez, se usa la de menor "
+"número."
+
+#: includes/class-campaigns.php:625
+msgid "Text"
+msgstr "Texto"
+
+#: includes/class-campaigns.php:626
+msgid "Period"
+msgstr "Periodo"
+
+#: includes/class-campaigns.php:627
+msgid "Status"
+msgstr "Estado"
+
+#: includes/class-campaigns.php:628
+msgid "Scope"
+msgstr "Alcance"
+
+#. translators: %d: number of products.
+#: includes/class-campaigns.php:657
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] "%d producto"
+msgstr[1] "%d productos"
+
+#. translators: %d: number of categories.
+#: includes/class-campaigns.php:662
+#, php-format
+msgid "%d category"
+msgid_plural "%d categories"
+msgstr[0] "%d categoría"
+msgstr[1] "%d categorías"
+
+#. translators: %d: number of tags.
+#: includes/class-campaigns.php:667
+#, php-format
+msgid "%d tag"
+msgid_plural "%d tags"
+msgstr[0] "%d etiqueta"
+msgstr[1] "%d etiquetas"
+
+#: includes/class-settings.php:87
+msgid "Pill"
+msgstr "Píldora"
+
+#: includes/class-settings.php:88
+msgid "Rectangle"
+msgstr "Rectángulo"
+
+#: includes/class-settings.php:89
+msgid "Circle"
+msgstr "Círculo"
+
+#: includes/class-settings.php:90
+msgid "Pointed tag"
+msgstr "Etiqueta con punta"
+
+#: includes/class-settings.php:91
+msgid "Vertical ribbon"
+msgstr "Cinta vertical"
+
+#: includes/class-settings.php:92
+msgid "Semicircle"
+msgstr "Semicírculo"
+
+#: includes/class-settings.php:93
+msgid "Wavy star"
+msgstr "Estrella ondulada"
+
+#: includes/class-settings.php:94
+msgid "Corner triangle"
+msgstr "Triángulo de esquina"
+
+#: includes/class-settings.php:101
+msgid "Normal"
+msgstr "Normal"
+
+#: includes/class-settings.php:102
+msgid "Bold"
+msgstr "Negrita"
+
+#: includes/class-settings.php:103
+msgid "Italic"
+msgstr "Cursiva"
+
+#: includes/class-settings.php:110
+msgid "System (default)"
+msgstr "Sistema (por defecto)"
+
+#: includes/class-settings.php:114
+msgid "Georgia (serif)"
+msgstr "Georgia (serif)"
+
+#: includes/class-settings.php:115
+msgid "Monospace"
+msgstr "Monoespaciada"
+
+#: includes/class-settings.php:122
+msgid "No animation"
+msgstr "Sin animación"
+
+#: includes/class-settings.php:123
+msgid "Pulse"
+msgstr "Pulso"
+
+#: includes/class-settings.php:124
+msgid "Shine"
+msgstr "Brillo"
+
+#: includes/class-settings.php:125
+msgid "Gentle shake"
+msgstr "Shake suave"
+
+#: includes/class-settings.php:132 includes/class-stats-page.php:108
+msgid "By percentage range"
+msgstr "Por rango de porcentaje"
+
+#: includes/class-settings.php:133
+msgid "By category"
+msgstr "Por categoría"
+
+#. translators: 1: lower bound of a percentage range, 2: upper bound.
+#: includes/class-settings.php:146
+#, php-format
+msgid "%1$s%% – %2$s%%"
+msgstr "%1$s %% – %2$s %%"
+
+#: includes/class-settings.php:447 includes/class-settings.php:448
+#: includes/class-settings.php:583 includes/class-stats-page.php:85
+msgid "Discount badges"
+msgstr "Badges de descuento"
+
+#: includes/class-settings.php:566
+msgid "No rule (default color)"
+msgstr "Sin regla (color por defecto)"
+
+#: includes/class-settings.php:588
+msgid "Shape"
+msgstr "Forma"
+
+#: includes/class-settings.php:600 includes/class-settings.php:626
+msgid "Color"
+msgstr "Color"
+
+#: includes/class-settings.php:616
+msgid "Number of intervals"
+msgstr "Cantidad de intervalos"
+
+#: includes/class-settings.php:621
+msgid ""
+"Ranges are calculated automatically by splitting 1% to 100% into parts that "
+"are as equal as possible, with no gaps or overlaps."
+msgstr ""
+"Los rangos se calculan automáticamente, repartiendo del 1 % al 100 % en "
+"partes lo más iguales posible, sin huecos ni solapes."
+
+#: includes/class-settings.php:624
+msgid "Interval"
+msgstr "Intervalo"
+
+#: includes/class-settings.php:625
+msgid "Range"
+msgstr "Rango"
+
+#: includes/class-settings.php:627
+msgid "Preview"
+msgstr "Vista previa"
+
+#: includes/class-settings.php:654
+msgid "Typography"
+msgstr "Tipografía"
+
+#: includes/class-settings.php:658
+msgid "Size"
+msgstr "Tamaño"
+
+#: includes/class-settings.php:667
+msgid "Style"
+msgstr "Estilo"
+
+#: includes/class-settings.php:673
+msgid "Font"
+msgstr "Fuente"
+
+#: includes/class-settings.php:675
+msgid "System fonts only; no external font is loaded."
+msgstr "Solo fuentes del sistema; no se carga ninguna fuente externa."
+
+#: includes/class-settings.php:681
+msgid "Animation"
+msgstr "Animación"
+
+#: includes/class-settings.php:688
+msgid "Analytics"
+msgstr "Analítica"
+
+#: includes/class-settings.php:693
+msgid "Enable click analytics"
+msgstr "Activar la analítica de clics"
+
+#: includes/class-settings.php:695
+msgid ""
+"Counts clicks on products with a badge or ribbon, without storing personal "
+"data. It uses a first-party session cookie (30 minutes); depending on your "
+"country it may require a cookie notice."
+msgstr ""
+"Cuenta clics en productos con badge o cinta, sin guardar datos personales. "
+"Usa una cookie propia de sesión (30 minutos); según tu país puede requerir "
+"aviso de cookies."
+
+#: includes/class-settings.php:700
+msgid "Do not count visits from administrators and shop managers"
+msgstr "No contar las visitas de administradores y gestores de la tienda"
+
+#: includes/class-settings.php:705
+msgid "View badge statistics"
+msgstr "Ver estadísticas de badges"
+
+#: includes/class-settings.php:709
+msgid "Data"
+msgstr "Datos"
+
+#: includes/class-settings.php:714
+msgid "Delete all data when the plugin is uninstalled"
+msgstr "Eliminar todos los datos al desinstalar el plugin"
+
+#: includes/class-settings.php:716
+msgid ""
+"Removes the settings, ribbon campaigns and statistics when you delete the "
+"plugin from the Plugins screen. Left unchecked (default), the data is kept "
+"in case you reinstall it."
+msgstr ""
+"Borra los ajustes, las campañas de cinta y las estadísticas cuando elimines "
+"el plugin desde la pantalla de Plugins. Desmarcado (por defecto), los datos "
+"se conservan por si lo reinstalas."
+
+#: includes/class-settings.php:743
+msgid ""
+"Parent categories only. If a product is in several, the first one in this "
+"list is used; drag the rows to change the priority. A product that is only "
+"in a subcategory takes the color of its parent category."
+msgstr ""
+"Solo categorías padre. Si un producto está en varias, se usa la primera de "
+"esta lista; arrastra las filas para cambiar la prioridad. Un producto que "
+"solo esté en una subcategoría toma el color de su categoría padre."
+
+#: includes/class-settings.php:755
+msgid "No rules: every category uses the default color."
+msgstr "Sin reglas: todas las categorías usan el color por defecto."
+
+#: includes/class-settings.php:763
+msgid "Add category"
+msgstr "Agregar categoría"
+
+#: includes/class-settings.php:768
+msgid "Default color"
+msgstr "Color por defecto"
+
+#: includes/class-settings.php:769
+msgid "(all other categories)"
+msgstr "(resto de categorías)"
+
+#: includes/class-settings.php:788
+msgid "Drag to change the priority"
+msgstr "Arrastrar para cambiar la prioridad"
+
+#: includes/class-settings.php:789
+msgid "Remove"
+msgstr "Quitar"
+
+#: includes/class-settings.php:795
+msgid "Live preview"
+msgstr "Vista previa en vivo"
+
+#: includes/class-settings.php:804
+msgid "Test percentage"
+msgstr "Porcentaje de prueba"
+
+#: includes/class-settings.php:808
+msgid "Test category"
+msgstr "Categoría de prueba"
+
+#: includes/class-settings.php:810
+msgid ""
+"Changes show up here instantly, without saving. They are applied to your "
+"shop when you click Save Changes."
+msgstr ""
+"Los cambios se ven aquí al instante, sin guardar. Se aplican a tu tienda al "
+"pulsar «Guardar cambios»."
+
+#: includes/class-stats-page.php:49 includes/class-stats-page.php:50
+#: includes/class-stats-page.php:77
+msgid "Badge statistics"
+msgstr "Estadísticas de badges"
+
+#. translators: %s: link to the plugin settings screen.
+#: includes/class-stats-page.php:84
+#, php-format
+msgid ""
+"Analytics is turned off, so no new data is being recorded. You can turn it "
+"on in %s."
+msgstr ""
+"La analítica está desactivada, así que no se están registrando datos nuevos."
+" Puedes activarla en %s."
+
+#: includes/class-stats-page.php:91
+msgid "Period:"
+msgstr "Periodo:"
+
+#: includes/class-stats-page.php:95
+msgid "Last year"
+msgstr "Último año"
+
+#. translators: %d: number of days.
+#: includes/class-stats-page.php:97
+#, php-format
+msgid "Last %d days"
+msgstr "Últimos %d días"
+
+#: includes/class-stats-page.php:108
+msgid "Discount range"
+msgstr "Rango de descuento"
+
+#: includes/class-stats-page.php:109
+msgid "By category color"
+msgstr "Por color de categoría"
+
+#: includes/class-stats-page.php:109
+msgid "Category"
+msgstr "Categoría"
+
+#: includes/class-stats-page.php:110
+msgid "By ribbon campaign"
+msgstr "Por campaña de cinta"
+
+#: includes/class-stats-page.php:110
+msgid "Campaign"
+msgstr "Campaña"
+
+#: includes/class-stats-page.php:126
+msgid ""
+"There is no data for this period yet. It will appear once visitors see and "
+"click products with a badge or ribbon."
+msgstr ""
+"Todavía no hay datos en este periodo. Aparecerán cuando los visitantes vean "
+"y hagan clic en productos con badge o cinta."
+
+#. translators: %d: minimum number of sessions for a reliable rate.
+#: includes/class-stats-page.php:136
+#, php-format
+msgid ""
+"The click rate is the percentage of sessions that saw that option and "
+"clicked a product that has it (image or title). A session that sees several "
+"options counts in each one, so the rows do not add up. With fewer than %d "
+"sessions the rate is not reliable."
+msgstr ""
+"La tasa de clic es el porcentaje de sesiones que vieron esa opción e "
+"hicieron clic en un producto que la tiene (imagen o título). Una sesión que "
+"ve varias opciones cuenta en cada una, por eso las filas no se suman. Con "
+"menos de %d sesiones la tasa no es fiable."
+
+#: includes/class-stats-page.php:211
+msgid "Sessions"
+msgstr "Sesiones"
+
+#: includes/class-stats-page.php:212
+msgid "Sessions with a click"
+msgstr "Sesiones con clic"
+
+#: includes/class-stats-page.php:213
+msgid "Click rate"
+msgstr "Tasa de clic"
+
+#: includes/class-stats-page.php:214
+msgid "Clicks"
+msgstr "Clics"
+
+#. translators: %d: minimum number of sessions for a reliable rate.
+#: includes/class-stats-page.php:225
+#, php-format
+msgid "Fewer than %d sessions: the rate is not reliable"
+msgstr "Menos de %d sesiones: la tasa no es fiable"
+
+#: includes/class-stats-page.php:226
+msgid "low data"
+msgstr "pocos datos"
+
+#: includes/class-stats-page.php:230
+msgid "best rate"
+msgstr "mejor tasa"
+
+#. translators: %s: percentage number, e.g. 12.5
+#: includes/class-stats-page.php:242
+#, php-format
+msgid "%s%%"
+msgstr "%s %%"
+
+#: includes/class-stats-page.php:284
+msgid "Default color (no rule)"
+msgstr "Color por defecto (sin regla)"
+
+#. translators: %d: category ID.
+#: includes/class-stats-page.php:299
+#, php-format
+msgid "Category #%d (deleted)"
+msgstr "Categoría #%d (eliminada)"
+
+#. translators: %d: campaign ID.
+#: includes/class-stats-page.php:310
+#, php-format
+msgid "Campaign #%d (deleted)"
+msgstr "Campaña #%d (eliminada)"
+
+#. translators: %d: campaign ID.
+#: includes/class-stats-page.php:318
+#, php-format
+msgid "Campaign #%d"
+msgstr "Campaña #%d"
+
+#. translators: 1: campaign title, 2: ribbon text.
+#: includes/class-stats-page.php:321
+#, php-format
+msgid "%1$s — “%2$s”"
+msgstr "%1$s — «%2$s»"
+
+#. Description of the plugin
+#: vos-discount-badge.php:0
+msgid ""
+"Shows a discount percentage badge on WooCommerce product images, with "
+"temporary ribbons and click analytics."
+msgstr ""
+"Muestra un badge con el porcentaje de descuento sobre la imagen de los "
+"productos de WooCommerce, con cintas temporales y analítica de clics."
